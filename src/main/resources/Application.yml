@@ -1,0 +1,15 @@
+#spring:
+#  application:
+#    name:profile_Demo
+#
+#
+#server:
+#  port:9090
+#
+#app:
+#  welcome:
+#    message: "hello welcome to port 9090"
+
+
+
+#priority always given to application.properties
